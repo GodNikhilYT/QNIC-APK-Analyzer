@@ -112,3 +112,5 @@ To build the installer, install [Inno Setup](https://jrsoftware.org/isdl.php) an
 
 **Nikhil Choudhary**, MCA
 [GitHub](https://github.com/GodNikhilYT) · [LinkedIn](https://linkedin.com/in/nikhil-choudhary-mca-student-java-developer)
+## 📜 License
+MIT License © 2026 Nikhil Choudhary
