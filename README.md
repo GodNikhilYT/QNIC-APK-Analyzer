@@ -21,7 +21,8 @@
 
 Fraudulent APK files often ask for access their stated purpose does not need. **QNIC APK Analyzer** reads APK files **without running them**, explains selected risky permissions, extracts links and creates a PDF report.
 
-![Home screen](docs/home.png)
+![Home screen]
+<img width="1366" height="768" alt="home" src="https://github.com/user-attachments/assets/c6d3bfb2-38b8-4c29-8b58-13004bb5dac8" />
 
 ## ✨ Features
 
